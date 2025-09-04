@@ -37,8 +37,6 @@ const NoteScreen = () => {
     }
   },[user, authLoading])
 
-console.log("user->>",user)
-
   useEffect(() => {
     if(user) {
       fetchNotes();
